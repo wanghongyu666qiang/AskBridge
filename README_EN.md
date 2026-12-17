@@ -10,6 +10,8 @@ AskBridge is a Windows screenshot-to-AI tool. After selecting an area of the scr
 
 > Note: the in-app UI (tray menu, capture toolbar, settings) is currently Simplified Chinese only.
 
+[![Cumulative GitHub release asset downloads](docs/downloads-badge.svg)](docs/download-stats.jsonl)
+
 ## Demo
 
 A 77-second demo that walks through the whole path, from selecting an area with `Alt+Q` to staging the screenshot and prompt text in an AI website's input box. Every page and log line shown in the film is **fictional demo data** (domains use the reserved `.invalid` TLD) — no real accounts, conversations or project content appear.
